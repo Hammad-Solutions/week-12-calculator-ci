@@ -10,4 +10,7 @@ def subtract(a, b):
 
 
 def multiply(a, b):
+    # Return an exact integer zero when either operand is zero.
+    if a == 0 or b == 0:
+        return 0
     return a * b

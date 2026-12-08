@@ -22,6 +22,9 @@ class CalculatorTests(unittest.TestCase):
     def test_multiply_by_zero(self):
         self.assertEqual(multiply(9, 0), 0)
 
+    def test_multiply_zero_on_left(self):
+        self.assertEqual(multiply(0, -7), 0)
+
 
 if __name__ == "__main__":
     unittest.main()
